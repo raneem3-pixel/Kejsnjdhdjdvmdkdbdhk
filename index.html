@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Private Access</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: radial-gradient(circle at top, #2e1a47, #120821);
+      font-family: system-ui, -apple-system, sans-serif;
+      color: #fff;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      padding: 40px 25px;
+      text-align: center;
+      width: 100%;
+      max-width: 360px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 18px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 20px;
+      font-size: 13px;
+      color: #d1c4e9;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 26px;
+      margin: 0 0 15px;
+      color: #f3e5f5;
+    }
+    p {
+      font-size: 15px;
+      color: #b39ddb;
+      line-height: 1.7;
+      margin-bottom: 30px;
+    }
+    .input-group {
+      display: flex;
+      gap: 10px;
+    }
+    input {
+      flex: 1;
+      background: #130921;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 12px;
+      padding: 12px;
+      color: #fff;
+      text-align: center;
+      font-size: 18px;
+      outline: none;
+    }
+    button {
+      background: #f5b942;
+      color: #1a0f2e;
+      border: none;
+      border-radius: 12px;
+      padding: 0 22px;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    #secret-page {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- شاشة الباسورد -->
+  <div class="card" id="login-page">
+    <div class="badge">Private Access</div>
+    <h1>اكتبي الباسورد</h1>
+    <p>رساله من رنيم  الي ريتال المعفنه </p>
+    <div class="input-group">
+      <input type="text" id="pass" placeholder="••••">
+      <button onclick="checkPass()">دخول</button>
+    </div>
+  </div>
+
+  <!-- الصفحة المفاجأة -->
+  <div class="card" id="secret-page">
+    <div class="badge">مفاجأة ✨</div>
+    <h1>رسالتك الخاصة هنا</h1>
+    <p>
+      انتي اختي يا مرا عايزاني اقولك كلام حلو ايه غير اني بعشق ميتينك بكلاحتك بغلاستك يقرفك بكسمك يا كسمك بعيدا عن الهزار والله بحبك بجد يعني انتي اختي وكل حاجه ليه لما بعطل بجيلك ولو عطلت هجيلك يا قلبي
+    </p>
+  </div>
+
+  <script>
+    function checkPass() {
+      const password = document.getElementById('pass').value.trim();
+      if (password === "10/2/2024") {
+        document.getElementById('login-page').style.display = 'none';
+        document.getElementById('secret-page').style.display = 'block';
+      } else {
+
+        alert("الباسورد غلط يا أحبه يا بنت الكلب!");
+      }
+    }
+  </script>
+
+</body>
+</html>
